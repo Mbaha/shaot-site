@@ -16,31 +16,39 @@
 </head>
 <body>
 <h1>Shaot</h1>
-<p class="muted">Driver-to-driver speed-trap heads-ups for iPhone and Android.</p>
+<p class="muted">Driver-to-driver heads-ups about speed traps and livestock on the road, for iPhone and Android.</p>
 
 <h2 id="support">Support</h2>
-<p>Questions, problems or feedback: <a href="mailto:mbaha@okavango.me">mbaha@okavango.me</a>. Please include your phone model and app version (shown in the app under <b>Set → This iPhone</b>).</p>
+<p>Questions, problems or feedback: <a href="mailto:mbaha@okavango.me">mbaha@okavango.me</a>. Please include your phone model and app version (shown in the app under <b>Set → This iPhone</b> or <b>Set → This phone</b>).</p>
 <p>To report an inaccurate or abusive report, use <b>Flag</b> on the report in the <b>Check</b> tab.</p>
 
 <h2 id="privacy">Privacy policy</h2>
-<p class="muted">Last updated 5 December 2026. Data controller: Mbahahauka Anderson Kambimba, P.O. Box 31, Shakawe, Botswana (<a href="mailto:mbaha@okavango.me">mbaha@okavango.me</a>). We process personal data in line with the Botswana Data Protection Act.</p>
+<p class="muted">Last updated 14 December 2026. Data controller: Mbahahauka Anderson Kambimba, P.O. Box 31, Shakawe, Botswana (<a href="mailto:mbaha@okavango.me">mbaha@okavango.me</a>). We process personal data in line with the Botswana Data Protection Act.</p>
 
 <h3>No account, no name</h3>
-<p>Shaot never asks for your name, email or phone number. On first launch the app creates a random anonymous identifier, used only to stop duplicate votes and limit spam.</p>
+<p>Shaot never asks for your name, email or phone number. On first launch the app creates a random anonymous identifier, used only to stop duplicate votes, limit spam and let you delete your data. If Shaot isn't used for 12 months, the identifier is deleted.</p>
 
 <h3>What we collect and why</h3>
 <table>
   <tr><th>Data</th><th>When</th><th>Why</th><th>Kept for</th></tr>
-  <tr><td>Location, direction of travel and road name of a report, with your anonymous identifier</td><td>When you report a speed trap</td><td>To show the report to nearby drivers and find hotspots</td><td>30 days, then deleted</td></tr>
+  <tr><td>Location, direction of travel and road name of a report, with your anonymous identifier</td><td>When you report a speed trap or livestock</td><td>To show the report to nearby drivers and find hotspots. Other drivers never see who sent it</td><td>30 days, then deleted; only daily totals per area remain, which identify no one</td></tr>
   <tr><td>Your “Still there / Not there” votes and flags, with your anonymous identifier</td><td>When you vote or flag</td><td>To keep reports accurate and remove abuse</td><td>Deleted with the report (30 days)</td></tr>
-  <tr><td>Your current location, direction and road name</td><td>While Shaot is running, including in the background if you allow it</td><td>To find reports near you</td><td><b>Not stored</b> — used to answer the request, then discarded</td></tr>
+  <tr><td>Your current location, direction and road name</td><td>While Shaot is open, and during a drive with the screen off: on iPhone if you allow background alerts, on Android while the drive notification is showing</td><td>To find reports near you</td><td><b>Not stored</b> — used to answer the request, then discarded</td></tr>
   <tr><td>Anonymous usage statistics: an approximately 1 km map area, the hour, what happened (app opened, driving, report sent, vote, alert played), app version and platform</td><td>While Shaot is in use, unless you turn it off</td><td>To understand where and how much Shaot is used and plan improvements</td><td>90 days; after that only daily totals per area, which identify no one</td></tr>
 </table>
 <p>Usage statistics are not linked to your anonymous identifier, your device or your IP address. Your exact position is never sent for statistics — the app rounds it to an area of roughly 1 km before sending. A random code that changes every day lets us count how many phones used Shaot that day, but not link one day to the next.</p>
-<p>Our hosting provider (Supabase) keeps short-term technical server logs, which include IP addresses, for security and reliability. On iPhone, the road name is looked up using Apple Maps.</p>
+<p>Our hosting provider (Supabase) keeps short-term technical server logs, which include IP addresses, for security and reliability.</p>
+
+<h3>Maps and road names</h3>
+<p><b>On iPhone</b>, the map and road names come from Apple Maps.</p>
+<p><b>On Android</b>, the map comes from Google Maps. Google's map software collects some data directly from your phone: your IP address, phone model and Android version, crash reports from the map, how the map is moved and zoomed, and a random identifier for the map software. Google uses this to run, measure and improve its services. We don't receive it, and turning off usage statistics or deleting your data in Shaot doesn't affect it. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+<p>To find the name of the road you're on, Android sends your location to the phone's address-lookup service, which is normally provided by Google.</p>
+
+<h3>Phone backups</h3>
+<p>If backup is turned on for your Android phone, your Shaot settings, recent votes and any reports still waiting to send may be included in your own backup. Your anonymous identifier and unsent usage statistics are not.</p>
 
 <h3>What we don't do</h3>
-<p>No advertising. No selling or sharing data with data brokers. No tracking across other apps or websites. No third-party analytics or advertising tools.</p>
+<p>No advertising. No selling or sharing data with data brokers. No tracking across other apps or websites. We don't use any third-party analytics or advertising tools; on Android, Google Maps collects the data described above.</p>
 
 <h3>Your choices</h3>
 <ul>
